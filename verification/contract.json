@@ -1,0 +1,8 @@
+{
+  "scope": "成本与能力约束模型路由器，从候选模型中挑选满足最低质量、上下文长度与预算上限的最经济模型。",
+  "domain": "最低质量要求、上下文需求与成本预算共 24 组状态，无满足约束模型时返回拒绝诊断。",
+  "mutant": [
+    "    if costs[i] <= max_cost && quals[i] >= min_qual && ctxs[i] >= need_ctx {",
+    "    if costs[i] < max_cost && quals[i] >= min_qual && ctxs[i] >= need_ctx {"
+  ]
+}
