@@ -1,7 +1,7 @@
 namespace agent_routing;
 
 import std;
-import .internal.core;
+import .internal.agent_routing_core;
 
 struct RouteChoice {
     ok:        bool = false,
@@ -28,7 +28,7 @@ fn select_model(costs: const i64[:], quals: const i64[:], ctxs: const i64[:], mi
     var best_q: i64 = 0;
     for i in 0..n {
         if costs[i] <= max_cost && quals[i] >= min_qual && ctxs[i] >= need_ctx {
-            if core::better_candidate(found, costs[i], quals[i], best_c, best_q) {
+            if agent_routing_core::better_candidate(found, costs[i], quals[i], best_c, best_q) {
                 found = true;
                 best_i = i;
                 best_c = costs[i];

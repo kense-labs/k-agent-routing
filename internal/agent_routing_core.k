@@ -1,4 +1,4 @@
-namespace core;
+namespace agent_routing_core;
 
 import std;
 
