@@ -1,6 +1,6 @@
 # k-agent-routing
 
-K1771 · 模型选择策略 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1771 · 模型选择策略 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 成本与能力约束模型路由器，从候选模型中挑选满足最低质量、上下文长度与预算上限的最经济模型。
 
@@ -11,7 +11,7 @@ K1771 · 模型选择策略 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import agent_routing;`：
 
 ```sh
-k add kense-labs/k-agent-routing --version "^0.1.0"
+k add kense-labs/k-agent-routing --version "^0.1.1"
 k lock
 k audit
 ```
