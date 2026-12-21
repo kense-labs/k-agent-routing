@@ -11,13 +11,13 @@ struct RouteChoice {
     quality:   i64  = 0,
 }
 
-fn routing_diagnostic(rc: i64) -> const u8[:] {
+inline fn routing_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid model catalog arrays"; }
     return "no model satisfies quality, context, and budget constraints";
 }
 
-fn select_model(costs: const i64[:], quals: const i64[:], ctxs: const i64[:], min_qual: i64, need_ctx: i64, max_cost: i64) -> RouteChoice {
+inline fn select_model(costs: const i64[:], quals: const i64[:], ctxs: const i64[:], min_qual: i64, need_ctx: i64, max_cost: i64) -> RouteChoice {
     let n = costs.len;
     if n < 1 || quals.len != n || ctxs.len != n || max_cost < 0 {
         return RouteChoice { ok: false, rc: 1, .. };
